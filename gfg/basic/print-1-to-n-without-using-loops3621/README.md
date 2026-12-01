@@ -28,7 +28,7 @@ Explanation: We have to print numbers from 1 to 10.
 **Language:** Python  
 **Runtime:** N/A  
 **Memory:** N/A  
-**Submitted:** 2026-12-01T13:12:07.735Z  
+**Submitted:** 2026-12-01T13:12:13.646Z  
 
 ```py
 class Solution:
